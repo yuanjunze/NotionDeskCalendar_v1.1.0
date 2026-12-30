@@ -1,0 +1,12 @@
+name: Windows build and offline tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run offline self-tests
+        shell: cmd
+        run: BuildTest.cmd

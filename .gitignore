@@ -1,0 +1,22 @@
+# Local OAuth credentials and calendar data
+*.json
+*.ics
+*.dat
+*.log
+*.env
+.env.*
+selftest.txt
+credentials/
+secrets/
+# Build products and IDE files
+*.exe
+*.dll
+*.pdb
+*.zip
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
